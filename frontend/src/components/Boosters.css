@@ -1,0 +1,72 @@
+.boosters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booster-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s;
+}
+
+.booster-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.booster-icon {
+  font-size: 48px;
+  min-width: 60px;
+  text-align: center;
+}
+
+.booster-info {
+  flex: 1;
+}
+
+.booster-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+}
+
+.booster-info p {
+  margin: 3px 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.booster-effect {
+  color: #fbbf24 !important;
+  font-weight: bold !important;
+}
+
+.booster-btn {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.booster-btn:hover:not(.disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.5);
+}
+
+.booster-btn.disabled {
+  background: rgba(255, 255, 255, 0.1);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
